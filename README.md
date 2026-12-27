@@ -1,117 +1,50 @@
-<h1 align="center">Kaylee Henry</h1>
-<h3 align="center">Computer Science Student at Georgia Tech • Developer • Designer</h3>
+<!-- Header: click to play Beyond the Sky -->
+<a href="https://kaylee162.github.io/BeyondTheSkySite/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg"><img src="assets/header-light.svg" width="100%" alt="Kaylee Henry. I design it, then I build it. Press start to play my Game Boy Advance game."></picture></a>
 
 <p align="center">
-I build polished, user-focused software across web, systems, and game development.
-I enjoy combining strong technical implementation with thoughtful design.
+  <a href="https://portfolio-website-delta-snowy-48.vercel.app"><b>Portfolio</b></a> &nbsp;/&nbsp;
+  <a href="https://www.linkedin.com/in/kaylee162"><b>LinkedIn</b></a> &nbsp;/&nbsp;
+  <a href="mailto:kayleehenry162@gmail.com"><b>Email</b></a>
 </p>
+
+<!-- About -->
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/terminal-dark.svg"><img src="assets/terminal-light.svg" width="100%" alt="ASCII self portrait of Kaylee next to quick facts: designer and developer, Computational Media at Georgia Tech, Eagle Scout, 6 GBA games, most active at 10 pm"></picture>
+
+## Pick a cartridge
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/kaylee162" target="_blank">LinkedIn</a>
-  •
-  <a href="mailto:kayleehenry162@gmail.com">Email</a>
-  •
-  <a href="https://github.com/kaylee162" target="_blank">GitHub</a>
+<a href="https://kaylee162.github.io/BeyondTheSkySite/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cart-beyond-dark.svg"><img src="assets/cart-beyond-light.svg" width="49%" alt="Beyond the Sky: a cozy Game Boy Advance farm quest, playable in the browser"></picture></a>
+<a href="https://garminanalyzer.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cart-garmin-dark.svg"><img src="assets/cart-garmin-light.svg" width="49%" alt="Garmin Analyzer: a live app that makes my runs and health stats readable"></picture></a>
+<a href="https://github.com/kaylee162/BuzzedIn"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cart-buzzedin-dark.svg"><img src="assets/cart-buzzedin-light.svg" width="49%" alt="BuzzedIn: an early-career job platform built with a team in Django"></picture></a>
+<a href="https://github.com/kaylee162/PhtographyGT"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cart-photo-dark.svg"><img src="assets/cart-photo-light.svg" width="49%" alt="GT Photography Club: a gallery-first club site in Next.js"></picture></a>
+<a href="https://github.com/kaylee162/TrailTales"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cart-trailtales-dark.svg"><img src="assets/cart-trailtales-light.svg" width="49%" alt="TrailTales: a scrapbook journal for hikes and trips, in React and TypeScript"></picture></a>
+<a href="https://github.com/kaylee162/SpaceTracker"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cart-space-dark.svg"><img src="assets/cart-space-light.svg" width="49%" alt="Space Tracker: live countdowns for rocket launches, in React"></picture></a>
 </p>
 
----
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/trail-dark.svg"><img src="assets/trail-light.svg" width="100%" alt="How I work: notice what bugs people, sketch, prototype in Figma, build, polish"></picture>
 
-## About Me
+<img src="assets/stack.svg" width="100%" alt="Map of languages to tools to projects. Text version below.">
 
-- Computer Science student at Georgia Tech
-- Interested in frontend, full-stack, systems, and game development
-- Build both class projects and larger portfolio-style applications
-- Strong interest in UI/UX, design systems, and clean interfaces
-- Comfortable moving between low-level C work and higher-level web stacks
-- Eagle Scout with leadership, planning, and execution experience
+<details>
+<summary><b>Text version of the map</b></summary>
+<br>
 
----
+| Language | Tools | Projects |
+|---|---|---|
+| C | GBA hardware | [Beyond the Sky](https://github.com/kaylee162/BeyondTheSky), [Astro Sweep](https://github.com/kaylee162/AdvancedAstroSweep) |
+| Python | Django, Flask | [BuzzedIn](https://github.com/kaylee162/BuzzedIn), [College Study Site](https://github.com/kaylee162/CollegeStudySite), [FinanceDash](https://github.com/kaylee162/FinanceDash) |
+| JavaScript | React, p5.js | [Space Tracker](https://github.com/kaylee162/SpaceTracker), [Crypto Insights](https://github.com/kaylee162/CryptoInsights), [Crash of Campaigns](https://github.com/kaylee162/CrashOfCampaigns) |
+| TypeScript | React, Next.js | [TrailTales](https://github.com/kaylee162/TrailTales), [GT Photography Club](https://github.com/kaylee162/PhtographyGT) |
+| Java | Graphs and trees | [DaleDB](https://github.com/kaylee162/DaleDatabase), [Queen Kingdom](https://github.com/kaylee162/QueenKingdom) |
 
-## Relevant Areas of Study
+</details>
 
-- Data Structures & Algorithms
-- Computer Architecture
-- Systems Programming
-- Object-Oriented Design
-- UI/UX and Frontend Development
+## Field notes
 
----
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/graph-months-dark.svg"><img src="assets/graph-months-light.svg" width="100%" alt="Mountain chart of commits by month, September 2025 to September 2026, peaking at 55 in April"></picture>
 
-## Languages & Tools
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/graph-languages-dark.svg"><img src="assets/graph-languages-light.svg" width="100%" alt="Public repos using each language and framework: C 7, JavaScript 6, Python 3, TypeScript 2, Java 2, React 5, Node 5, Tailwind 4, Vite 4, Motion 3, Django 2, Next.js 1, Flask 1"></picture>
 
-### Programming Languages  
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="42" alt="Java" title="Java"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="42" alt="Python" title="Python"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" width="42" alt="C" title="C"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" width="42" alt="C++" title="C++"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" width="42" alt="C#" title="C#"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/swift/swift-original.svg" width="42" alt="Swift" title="Swift"/>
-</p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/graph-hours-dark.svg"><img src="assets/graph-hours-light.svg" width="100%" alt="Commits by hour of day, peaking at 10 pm"></picture>
 
-### Frontend Development  
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="42" alt="HTML5" title="HTML5"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="42" alt="CSS3" title="CSS3"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" width="42" alt="Bootstrap" title="Bootstrap"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="42" alt="JavaScript" title="JavaScript"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="42" alt="TypeScript" title="TypeScript"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/swift/swift-original.svg" width="42" alt="SwiftUI" title="SwiftUI"/>
-</p>
-
-### Frontend Frameworks  
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="42" alt="React" title="React"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="42" alt="Node.js" title="Node.js"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" width="42" alt="Next.js" title="Next.js"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angularjs/angularjs-original.svg" width="42" alt="Angular" title="Angular"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vuejs/vuejs-original.svg" width="42" alt="Vue.js" title="Vue.js"/>
-</p>
-
-### Backend & Databases  
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" width="42" alt="Django" title="Django"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="42" alt="MySQL" title="MySQL"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" width="42" alt="SQLite" title="SQLite"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/supabase/supabase-original.svg" width="42" alt="Supabase" title="Supabase"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" width="42" alt="Firebase" title="Firebase"/>
-</p>
-
-### Developer Tools  
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="42" alt="Git" title="Git"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" width="42" alt="Bash" title="Bash"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="42" alt="VS Code" title="VS Code"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/visualstudio/visualstudio-plain.svg" width="42" alt="Visual Studio" title="Visual Studio"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/intellij/intellij-original.svg" width="42" alt="IntelliJ IDEA" title="IntelliJ IDEA"/>
-</p>
-
-### Design & Visualization  
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" width="42" alt="Figma" title="Figma"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/photoshop/photoshop-plain.svg" width="42" alt="Adobe Photoshop" title="Adobe Photoshop"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matlab/matlab-original.svg" width="42" alt="MATLAB" title="MATLAB"/>
-</p>
-
----
-
-## Commit Activity
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=kaylee162&theme=github-dark&hide_border=true&area=true" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=kaylee162&theme=github_dark" />
-</p>
-
----
-
-## What I’m Working On
-
-- IOS app designs with Figma and Swift/Firebase
-- Full-stack app development
-
-<p align="center">
-  Building thoughtful software with strong engineering and clean design.
-</p>
+<a href="https://github.com/kaylee162/AnimatedDucks"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pond-dark.svg"><img src="assets/pond-light.svg" width="100%" alt="Pixel ducks swimming on a pond. Thanks for wandering through."></picture></a>
